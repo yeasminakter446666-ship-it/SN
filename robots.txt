@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yeasminakter446666-ship-it.github.io/SN/sitemap.xml
